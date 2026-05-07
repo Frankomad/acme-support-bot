@@ -1,0 +1,18 @@
+[project]
+name = "acme-support-bot"
+version = "0.1.0"
+description = "AcmeCorp customer-support assistant — multi-agent on the OpenAI Agents SDK with Gmail MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.4.1",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "requests>=2.31",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+]
+
+[tool.setuptools]
+packages = ["agents_pkg", "tools"]
+py-modules = ["main", "models", "setup_database"]
